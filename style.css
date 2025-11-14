@@ -1,0 +1,71 @@
+body {background-color: #ffede3;
+background-repeat: repeat-x repeat-y;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-size: 14px;
+color: #000;
+}
+
+header {
+background-color: #c6ebfe;
+color: #1c5183;
+height:auto;
+font-style: italic;
+font-size: 24px;
+}
+
+header img {
+border-radius: 50px;
+}
+
+footer img {
+border-radius: 50px;
+}
+
+.block {
+height: auto;
+align-items: center;
+padding: 40px 0;
+text-align: center;
+}
+
+.block1 {background-color: #fbc7a2}
+.block2 {background-color: #fec659}
+.block2 img {filter: blur(25px); transition: 1s;}
+.block3 {background-color: #f18658}
+
+.name {font-size: 24px;}
+
+
+/* Комбинаторы */
+.block > p {
+    color: #555;
+    margin: 10px 0;
+}
+
+header a {
+    color: #1c5183;
+    margin: 0 10px;
+}
+
+
+
+/* Псевдоклассы */
+
+a:hover {
+    color: #007bff;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+input {border: 2px solid #fcebe3;
+padding: 5px;
+outline: none;}
+
+input:focus {
+    border-color: #461e04;
+    box-shadow: 0 0 20px #1a0b01;
+}
+
+.block2 img:hover {filter: blur(0px);}
